@@ -22,10 +22,13 @@ A hospital plans to develop an online system that allows patients to book appoin
 - Agile Methodology
 - MoSCoW Prioritization
 
+
 ### Project Documents
 
-1. Backlog Prioritization
-2. Sprint Planning
-3. MVP Scope
-4. Roadmap Overview
-5. Expected Output
+1. User Stories
+2. Backlog Prioritization
+3. Sprint Planning
+4. MVP Scope
+5. Roadmap Overview
+6. Expected Output
+
