@@ -11,9 +11,9 @@ Food Delivery Mobile Application using Agile Methodology, WSJF Prioritization, S
 
 To develop a basic food delivery mobile application that allows customers to browse restaurants, order food, make payments and track deliveries using Agile methodology.
 
-### 1. User Stories
+## 1. User Stories
 
-#### Customer User Stories
+### Customer User Stories
 
 1. As a customer, I want to register an account so that I can use the food delivery application.
 
@@ -31,10 +31,10 @@ To develop a basic food delivery mobile application that allows customers to bro
 
 8. As a customer, I want to track my delivery so that I can know the status of my order.
 
-#### Delivery Partner User Story
+### Delivery Partner User Story
 
 9. As a delivery partner, I want to update delivery status so that customers can know their order progress.
 
-### 2. Conclusion
+## 2. Conclusion
 
-These user stories describe the main requirements of a food delivery mobile application. They help the development team understand customer needs and plan application features.
+These user stories describe the main requirements of a food delivery mobile application. They help the development team understand customer needs and plan application features effectively. They also provide a foundation for backlog prioritization and sprint planning.
