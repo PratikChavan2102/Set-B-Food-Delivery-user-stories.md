@@ -19,6 +19,7 @@ Set A: Completed.
 
 ### Project Files
 
+- [User Stories](Set-B-Food-Delivery-user-stories.md)
 - [Backlog Prioritization](Set-B-Food-Delivery-backlog-prioritization.md)
 - [MVP Scope](Set-B-Food-Delivery-mvp-scope.md)
 - [Sprint Planning](Set-B-Food-Delivery-sprint-planning.md)
